@@ -18,11 +18,11 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install yfinance pandas numpy requests
-      - run: python situs.py
+      - run: python jalan.py
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          BALANCE: "1000"
+          BALANCE: "10 0"
           RISK_PCT: "1"
       - run: |
           git config user.name "signal-bot"
